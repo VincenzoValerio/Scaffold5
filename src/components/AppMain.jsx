@@ -132,10 +132,10 @@ export default function AppMain() {
                 <h2>Best Sellers</h2>
                 <div className="container card-container">
 
-                    <ProductCard nome="Linguine" img="" alt="" />
-                    <ProductCard nome="Spaghetti" img="" alt="" />
-                    <ProductCard nome="Bucatini" img="" alt="" />
-                    <ProductCard nome="Pasta mista" img="" alt="" />
+                    <ProductCard nome="Linguine" type="lunga" time="9" img="" alt="" />
+                    <ProductCard nome="Spaghetti" type="" time="" img="" alt="" />
+                    <ProductCard nome="Bucatini" type="lunga" time="12" img="" alt="" />
+                    <ProductCard nome="Pasta mista" type="lunga" time="11" img="" alt="" />
 
                 </div>
 
@@ -147,6 +147,8 @@ export default function AppMain() {
                             key={prodotto.id}
                             nome={prodotto.title}
                             img={prodotto.src}
+                            type={prodotto.type}
+                            time={prodotto.time}
                         />
                     )}
 
