@@ -11,7 +11,7 @@ export default function ProductCard(props) {
         <div className="prod-card">
             {img && <img src={img} alt={nome} />}
             <h3>{nome}</h3>
-            {(type && time) && <p>Pasta {type} - Cottura {time} minuti</p>}
+            {(type && time) ? <p>Pasta {type} - Cottura {time} minuti</p> : null}
         </div>
     )
 }
