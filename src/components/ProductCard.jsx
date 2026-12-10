@@ -1,5 +1,7 @@
 // item è un {oggetto} con title e src
 
+import { useState } from "react"
+
 export default function ProductCard({ nome, img, type, time }) {
 
     // const nome = props.nome
@@ -9,9 +11,15 @@ export default function ProductCard({ nome, img, type, time }) {
 
     // const { nome, img, type, time } = props
 
+    const [isOpen, setIsOpen] = useState(false)
+
+    function expandCard() {
+        setIsOpen(!isOpen)
+    }
+
     return <div className="prod-card">
-        {img && <img src={img} alt={nome} />}
+        {img && <img onClick={expandCard} src={img} alt={nome} />}
         <h3>{nome}</h3>
-        {(type && time) ? <p>Pasta {type} - Cottura {time} minuti</p> : null}
+        {isOpen ? <p>Pasta {type} - Cottura {time} minuti</p> : null}
     </div>
 }

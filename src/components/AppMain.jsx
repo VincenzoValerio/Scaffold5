@@ -120,11 +120,6 @@ export default function AppMain() {
         }
     ]
 
-    // const pastaNonEsistente = {
-    //     title: "pasta spaziale",
-    //     src: "https://www.sinonimi-contrari.it/includes/images/sharers/sinonimi-di-prova.png"
-    // }
-
     return (
         <main>
             <section id="products">
