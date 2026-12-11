@@ -127,10 +127,10 @@ export default function AppMain() {
                 <h2>Best Sellers</h2>
                 <div className="container card-container">
 
-                    <ProductCard nome="Linguine" type="lunga" time="9" img="" alt="" />
-                    <ProductCard nome="Spaghetti" type="" time="" img="" alt="" />
-                    <ProductCard nome="Bucatini" type="lunga" time="12" img="" alt="" />
-                    <ProductCard nome="Pasta mista" type="lunga" time="11" img="" alt="" />
+                    <ProductCard nome="Linguine" />
+                    <ProductCard nome="Spaghetti" />
+                    <ProductCard nome="Bucatini" />
+                    <ProductCard nome="Pasta mista" />
 
                 </div>
 

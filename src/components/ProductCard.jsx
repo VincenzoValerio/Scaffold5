@@ -13,13 +13,15 @@ export default function ProductCard({ nome, img, type, time }) {
 
     const [isOpen, setIsOpen] = useState(false)
 
+    const descrizione = (type && time) ? `Pasta ${type} - Cottura ${time} minuti` : "Dati non disponibili"
+
     function expandCard() {
         setIsOpen(!isOpen)
     }
 
     return <div className="prod-card">
-        {img && <img onClick={expandCard} src={img} alt={nome} />}
+        <img onClick={expandCard} src={img} alt={nome} />
         <h3>{nome}</h3>
-        {isOpen ? <p>Pasta {type} - Cottura {time} minuti</p> : null}
+        {isOpen ? <p>{descrizione}</p> : null}
     </div>
 }
